@@ -1,0 +1,8 @@
+```python
+import random
+
+answers = ['Yes', 'No', 'Maybe', 'Try again later', 'Outlook not so good', 'Definitely', 'Cannot predict now']
+
+random_answer = random.choice(answers)
+print(random_answer)
+```
